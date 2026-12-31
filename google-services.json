@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "406895138666",
+    "project_id": "expo-notifications-c1920",
+    "storage_bucket": "expo-notifications-c1920.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:406895138666:android:a5a8a9bcf0504af630f713",
+        "android_client_info": {
+          "package_name": "com.jmarquezp.ush"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjNFNZMucABZYocasloroWPJjst3OhyK8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
